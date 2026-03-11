@@ -54,7 +54,7 @@ export default function WelcomeScreen({
           <Leaf className="w-20 h-20 text-brand-500 mx-auto" />
         </motion.div>
 
-        <h1 className="text-4xl font-bold mb-4">مرحباً بك في حصاد</h1>
+        <h1 className="text-4xl font-bold mb-4">مرحباً بك في سنبلة</h1>
 
         <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
           ارفع صورة نباتك أو وصف أعراضه. سأساعدك في تحديد الأمراض والنقص وتوصيات

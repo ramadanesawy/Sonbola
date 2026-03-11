@@ -32,3 +32,30 @@ export interface Settings {
   autoScroll: boolean;
   playSound: boolean;
 }
+
+// plant/disease types used by the sidebar panel and pages
+export interface PlantDisease {
+  name: string;
+  type: "فطري" | "فيروسي" | "بكتيري";
+  affectsLeaf: boolean;
+  affectsFruit: boolean;
+  severity: "خفيف" | "متوسط" | "شديد";
+  symptoms: string[];
+  causes: string;
+  treatment: string;
+  prevention: string;
+}
+
+export interface Plant {
+  id: string;
+  name: string;
+  nameEn: string;
+  emoji: string;
+  category: string;
+  image: string;
+  leafImage: string;
+  description: string;
+  season: string;
+  region: string;
+  diseases: PlantDisease[];
+}

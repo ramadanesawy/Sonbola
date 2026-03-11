@@ -10,7 +10,7 @@ const notoSansArabic = Noto_Sans_Arabic({
 });
 
 export const metadata: Metadata = {
-  title: "حصاد - تحليل وتشخيص أمراض النباتات بالذكاء الاصطناعي",
+  title: "سنبلة - تحليل وتشخيص أمراض النباتات بالذكاء الاصطناعي",
   description: "منصة تحليل وتشخيص أمراض النباتات بالذكاء الاصطناعي",
 };
 

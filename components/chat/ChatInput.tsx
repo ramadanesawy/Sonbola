@@ -192,8 +192,8 @@ export default function ChatInput({ onSend }: ChatInputProps) {
         </div>
 
         <p className="text-xs text-center text-gray-500 italic mt-2">
-          حصاد قد يرتكب أخطاء. استشر دائماً خبيراً محلياً للمشاكل الخطيرة في صحة
-          النباتات.
+          سنبلة قد يرتكب أخطاء. استشر دائماً خبيراً محلياً للمشاكل الخطيرة في
+          صحة النباتات.
         </p>
       </div>
     </div>

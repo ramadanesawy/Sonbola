@@ -13,6 +13,7 @@ import {
   MoreHorizontal,
   Edit2,
   Trash2,
+  Leaf,
 } from "lucide-react";
 import { mockChatSessions } from "@/lib/mockData";
 import { formatDate } from "@/lib/utils";
@@ -163,6 +164,12 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
             icon={Settings}
             label="الإعدادات"
             href="/settings"
+            onClick={onClose}
+          />
+          <NavItem
+            icon={Leaf}
+            label="النباتات"
+            href="/plants"
             onClick={onClose}
           />
           <NavItem icon={Info} label="حول" href="/about" onClick={onClose} />

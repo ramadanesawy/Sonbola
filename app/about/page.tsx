@@ -60,7 +60,7 @@ export default function AboutPage() {
           className="text-center mb-12"
         >
           <Leaf className="w-16 h-16 text-brand-500 mx-auto mb-4" />
-          <h1 className="text-4xl font-bold mb-4">حول حصاد</h1>
+          <h1 className="text-4xl font-bold mb-4">حول سنبلة</h1>
           <p className="text-xl text-gray-600 dark:text-gray-300">
             تحليل صحة النباتات بالذكاء الاصطناعي في متناول يديك
           </p>
@@ -125,7 +125,7 @@ export default function AboutPage() {
             مدعوم بالذكاء الاصطناعي المتقدم
           </h2>
           <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-            حصاد يستخدم نماذج رؤية ذكاء اصطناعي متقدمة مدربة على ملايين الصور
+            سنبلة يستخدم نماذج رؤية ذكاء اصطناعي متقدمة مدربة على ملايين الصور
             النباتية لتوفير تحديد دقيق واكتشاف الأمراض. نظامنا يتعلم باستمرار من
             خبراء علم النبات وأطباء النبات لتقديم نصائح موثوقة وقابلة للتنفيذ
             لعناية النباتات وعلاجها.

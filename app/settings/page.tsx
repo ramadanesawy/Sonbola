@@ -103,7 +103,7 @@ export default function SettingsPage() {
       <div className="max-w-2xl mx-auto px-4 py-8">
         <Button variant="ghost" onClick={() => router.back()} className="mb-8">
           <ArrowLeft className="w-4 h-4 mr-2" />
-          Back
+          رجوع
         </Button>
 
         <motion.div
@@ -114,7 +114,7 @@ export default function SettingsPage() {
           <h1 className="text-3xl font-bold">الإعدادات</h1>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-semibold">Appearance</h2>
+            <h2 className="text-xl font-semibold">المظهر</h2>
 
             <div className="space-y-4 p-4 rounded-lg bg-gray-50 dark:bg-surface-800">
               <div className="flex items-center justify-between">
@@ -254,14 +254,14 @@ export default function SettingsPage() {
             <div className="p-4 rounded-lg bg-gray-50 dark:bg-surface-800">
               <div className="flex items-center gap-3 mb-2">
                 <Info className="w-5 h-5" />
-                <span className="font-medium">حصاد v1.0.0</span>
+                <span className="font-medium">سنبلة v1.0.0</span>
               </div>
               <Button
                 variant="ghost"
                 className="w-full justify-start"
                 onClick={() => router.push("/about")}
               >
-                تعرف على المزيد عن حصاد
+                تعرف على المزيد عن سنبلة
               </Button>
             </div>
           </section>
